@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>Convertidor de Audios</h1>
+    <form>
+      <div id="datosForm">
+        <label for="textoAudio">Nombre del audio:</label>
+        <input
+          type="text"
+          name="textoAudio"
+          id="textoAudio"
+          placeholder="Escribe el nombre del audio"
+        />
+        <label for="linkAudio"
+          >Introduce el link del audio para convertir</label
+        >
+        <input
+          type="text"
+          name="linkAudio"
+          id="linkAudio"
+          placeholder="Escribe el link del audio"
+        />
+        <button id="downloadBtn">Convertir</button>
+      </div>
+    </form>
+
+    <!-- área donde se mostrará el reproductor y controles de recorte -->
+    <div
+      id="cutterContainer"
+      style="margin-top: 20px; width: 80%; max-width: 600px"
+    ></div>
+
+    <script src="index.js"></script>
+    <link rel="stylesheet" href="index.css" />
+  </body>
+</html>
